@@ -387,7 +387,7 @@ const definitions: Doc[] = [
       {
         title: 'Keep the useful context',
         text: [
-          'OwnPilot keeps tasks, notes, calendar, contacts, bookmarks, expenses, habits and goals. You use them on their pages, and the assistant reads and changes them. The calendar is its own; it does not sync with Google or your phone.',
+          'OwnPilot keeps tasks, notes, calendar, contacts, bookmarks, expenses, habits and goals. You use them on their pages, and the assistant reads and changes them. After v0.10.0, the calendar can also show a Google calendar, or any other calendar with an iCal address: enter its secret address on the Calendar page, and OwnPilot reads it again every 15 minutes. It only reads those events; change them where they come from.',
         ],
       },
       {
