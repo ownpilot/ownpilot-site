@@ -1,7 +1,7 @@
 export const REPO = 'https://github.com/ownpilot/OwnPilot';
 export const SITE_REPO = 'https://github.com/ownpilot/ownpilot-site';
-export const VERSION = '0.8.3';
-export const SOURCE_COMMIT = 'eb4c27f29d4d12778621a83e49cd673cd8b62239';
+export const VERSION = '0.10.0';
+export const SOURCE_COMMIT = '40feb67561ce15f71d2ba8b488cf8346fb01a631';
 export const SOURCE = `${REPO}/blob/${SOURCE_COMMIT}`;
 export const dockerCommand = `git clone https://github.com/ownpilot/OwnPilot.git ownpilot
 cd ownpilot
@@ -10,10 +10,10 @@ cp .env.example .env
 docker compose --profile postgres up -d --build`;
 export const sourceCommand = `git clone https://github.com/ownpilot/OwnPilot.git ownpilot
 cd ownpilot
-cp .env.example .env
-# Set a strong POSTGRES_PASSWORD in .env.
 pnpm install
-docker compose --profile postgres up -d postgres
+cp .env.example .env
+pnpm db:up
+pnpm build
 pnpm dev`;
 export const windowsCommand = `git clone https://github.com/ownpilot/OwnPilot.git ownpilot
 cd ownpilot
@@ -29,11 +29,11 @@ export const navLinks = [
 export const faqs = [
   [
     'What exactly is OwnPilot?',
-    'OwnPilot is a self-hosted personal AI assistant platform. It connects your choice of AI models to tools, persistent memory, autonomous agents and workflows through a web interface, Telegram or WhatsApp.',
+    'OwnPilot is a self-hosted personal AI assistant platform. It connects your choice of AI models to tools, persistent memory, autonomous agents and workflows through a web interface and the messengers you already use.',
   ],
   [
     'Can I use it with local models?',
-    'Yes. OwnPilot supports Ollama, LM Studio, LocalAI and vLLM, alongside cloud providers and other OpenAI-compatible endpoints. Model capabilities and tool-calling support vary; choose a model suited to your tasks.',
+    'Yes. OwnPilot supports Ollama, LM Studio, LocalAI and vLLM, alongside cloud providers and other OpenAI-compatible endpoints. Addresses on your own network are refused until you set OWNPILOT_ALLOW_LOCAL_LLM_URL=true. Model capabilities and tool-calling support vary; choose a model suited to your tasks.',
   ],
   [
     'Does self-hosted mean my data never leaves my machine?',
@@ -41,11 +41,11 @@ export const faqs = [
   ],
   [
     'What do I need to get started?',
-    'For the Docker path, install Git and Docker with Compose. Clone the repository, copy .env.example to .env, set a strong database password and start the postgres profile. Open localhost:8080 and configure a provider in Settings → Config Center. Source development requires Node.js 22+, pnpm 10+ and PostgreSQL 16+.',
+    'For the Docker path, install Git and Docker with Compose. Clone the repository, copy .env.example to .env, set a strong database password and start the postgres profile. Open localhost:8080, choose a password with the setup code from the log, and enter the API key of your provider in Settings. Running from source needs Node.js 22.22.2 or newer, pnpm 12.31 or newer, and Docker for the PostgreSQL 18 database.',
   ],
   [
     'Can agents act without my approval?',
-    'OwnPilot offers configurable autonomy levels, tool policies, approval requirements and budgets. Claw agents can run a single task, continuously, on an interval or in response to events. Review the permissions and limits for each agent before enabling autonomous execution.',
+    'In a chat, the assistant asks before an action with consequences, such as sending an email, deleting a file or changing a setting. The web chat and Telegram show what would run; where nobody can be asked, it is refused. Tools that you put into a trigger or a workflow run as you set them up. Claws and souls work alone, within the limits and budgets that you set for each.',
   ],
   [
     'Is OwnPilot free to use?',

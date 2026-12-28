@@ -4,10 +4,10 @@ The independent English product site for [OwnPilot](https://github.com/ownpilot/
 
 ## Develop
 
-Use Node.js **26.12.0** (`.nvmrc`) and npm **12.2.0**. Install the matching Node release before installing npm globally.
+Use Node.js **26.15.1** (`.nvmrc`) and npm **12.2.3**. Install the matching Node release before installing npm globally.
 
 ```sh
-npm install --global npm@12.2.0
+npm install --global npm@12.2.3
 npm ci
 npm run dev
 ```
@@ -66,9 +66,9 @@ Edit `src/lib/docs.ts` for field guides and integrations; `src/lib/site.ts` for 
 
 The canonical social sharing asset is `public/og.png` (1200×630). Its full-resolution, ImageGen-created artwork is preserved at `assets/og-master.png`; `assets/og.prompt.md` records the generation brief and supplied brand references. Run `npm run assets` to export the web-sized OG card, its `social-card.png` compatibility copy, and application icons. Keep the source and generated PNGs committed; normal website builds do not regenerate them. Every page points its Open Graph and Twitter metadata to `/og.png`. The export check verifies the image's dimensions, format, compatibility copy and every page's metadata. See [research notes](docs/research.md) for provenance and verification decisions.
 
-## Versions verified on 2026-10-18
+## Versions
 
-Node.js 26.12.0; npm 12.2.0; Next.js 16.4.2; React 19.3.1; TypeScript 7.0.2; lucide-react 1.59.0; Fontsource JetBrains Mono 5.3.0; Sharp 0.35.5; Playwright 1.64.1; axe-core Playwright 4.14.0; Prettier 3.9.10. Space Grotesk and the reference studio fonts are self-hosted with their OFL licenses. Dependency versions are exact, with `package-lock.json`. Product version: v0.8.3, distinct from the website stack.
+`package.json` and `package-lock.json` hold the exact versions; keep them at the newest releases. Space Grotesk and the reference studio fonts are self-hosted with their OFL licenses. The product version and the commit that the texts were checked against are `VERSION` and `SOURCE_COMMIT` in `src/lib/site.ts`.
 
 ## License
 

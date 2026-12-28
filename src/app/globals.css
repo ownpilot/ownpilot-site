@@ -2288,6 +2288,7 @@
     color: var(--accent);
   }
   .faq-item > p {
+    overflow-wrap: anywhere;
     font-size: var(--type-small);
     line-height: 1.95;
     padding-left: 29px;
@@ -2875,6 +2876,7 @@
     margin-bottom: 18px;
   }
   .doc-section > p {
+    overflow-wrap: anywhere;
     font-size: var(--type-body);
     line-height: 1.95;
     margin-top: 15px;
@@ -2894,6 +2896,7 @@
     line-height: 2;
   }
   .doc-callout {
+    overflow-wrap: anywhere;
     display: flex;
     align-items: flex-start;
     gap: 13px;

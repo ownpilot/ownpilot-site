@@ -6,7 +6,7 @@
   "engines": {
     "node": ">=26.12.0 <27"
   },
-  "packageManager": "npm@12.2.0",
+  "packageManager": "npm@12.2.3",
   "scripts": {
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -20,20 +20,20 @@
     "assets": "node scripts/generate-assets.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "5.3.0",
-    "lucide-react": "1.59.0",
-    "next": "16.4.2",
+    "@fontsource-variable/jetbrains-mono": "6.0.1",
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.64.1",
-    "@types/node": "26.6.5",
-    "@types/react": "19.3.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "prettier": "3.9.10",
-    "sharp": "0.35.5",
-    "typescript": "7.0.2"
+    "prettier": "3.10.3",
+    "sharp": "0.35.6",
+    "typescript": "7.1.2"
   }
 }

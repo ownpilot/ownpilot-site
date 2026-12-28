@@ -2,6 +2,8 @@
 
 Reviewed 2026-10-18 for the standalone OwnPilot site.
 
+**Update 2026-12-28:** all product texts were checked again against the main branch after v0.10.0 (`SOURCE_COMMIT` in `src/lib/site.ts`). The notes on the product below describe v0.8.3.
+
 ## Product sources
 
 - Product: https://github.com/ownpilot/OwnPilot

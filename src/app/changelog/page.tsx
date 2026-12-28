@@ -29,19 +29,18 @@ export default function Changelog() {
             <span className="status-dot" />
             LATEST STABLE
           </span>
-          <time dateTime="2026-06-23">June 23, 2026</time>
+          <time dateTime="2026-12-27">December 27, 2026</time>
         </div>
         <div>
           <h2>OwnPilot v{VERSION}</h2>
           <p>
-            The current stable product release. The project’s full release notes and changelog
-            record the exact changes, fixes and upgrade details.
+            The database moves to PostgreSQL 18, once and with your old data kept. The assistant
+            writes and runs workflows, which take the place of plans. API keys and logins are
+            encrypted in the database, and an extension reaches your data only with a permission.
           </p>
           <p>
-            This website covers the documented platform: Claw and Soul agents, multi-provider
-            inference, tools, personal data, workflows and communication channels. Feature
-            descriptions are based on a verified source snapshot rather than a reconstructed release
-            history.
+            Read “Before you update” in the release notes first. The changelog also lists what is on
+            the main branch and not released yet.
           </p>
           <div className="release-links">
             <a

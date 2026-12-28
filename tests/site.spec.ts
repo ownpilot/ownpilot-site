@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { integrations } from '../src/lib/docs';
 import AxeBuilder from '@axe-core/playwright';
 const docSlugs = [
   'getting-started',
@@ -161,7 +162,9 @@ test('integration filters and empty state can recover', async ({ page }) => {
   await page.getByRole('textbox', { name: 'Search integrations' }).fill('no-integration-123');
   await expect(page.getByRole('heading', { name: 'No matching connections.' })).toBeVisible();
   await page.getByRole('button', { name: 'Reset filters' }).click();
-  await expect(page.getByRole('status')).toHaveText('24 documented connections');
+  await expect(page.getByRole('status')).toHaveText(
+    `${integrations.length} documented connections`,
+  );
 });
 test('reduced motion removes ambient animation without removing content', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });

@@ -68,7 +68,7 @@ const features = [
     icon: MessageSquare,
     title: 'Good company. Anywhere.',
     description:
-      'Start in the web UI. Keep the conversation going on Telegram or WhatsApp. Add voice when typing can wait.',
+      'Start in the web UI. Keep the conversation going on Telegram, WhatsApp, Discord or email. Add voice when typing can wait.',
     href: '/docs/channels/',
     label: 'Connect your channels',
     className: 'feature-channels',
@@ -78,7 +78,7 @@ const features = [
     icon: ShieldCheck,
     title: 'You hold the controls.',
     description:
-      'Your deployment, your model, your permissions. Set approval requirements and boundaries for what your agents can do.',
+      'Your deployment, your model, your permissions. The assistant asks before it sends, deletes or changes something that matters.',
     href: '/docs/security/',
     label: 'Understand the boundaries',
     className: 'feature-security',
@@ -479,8 +479,8 @@ export default function Home() {
             </span>
           </div>
           <p className="setup-important">
-            Copy the environment template and set a strong database password before starting.
-            Configure your AI provider in Config Center after launch.
+            Copy the environment template and set a strong database password before starting. Enter
+            the API key of your AI provider in Settings after launch.
           </p>
           <Link href="/docs/installation/" className="text-link">
             All installation options
