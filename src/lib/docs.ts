@@ -1,4 +1,4 @@
-import { dockerCommand, sourceCommand, windowsCommand, SOURCE } from './site';
+import { dockerCommand, sourceCommand, windowsCommand, SOURCE, VERSION } from './site';
 export type DocSection = {
   title: string;
   text: string[];
@@ -182,8 +182,8 @@ const definitions: Doc[] = [
   },
   {
     slug: 'agents',
-    title: 'Meet your working crew',
-    summary: 'Chat agents, Claw runtimes, Soul identities and multi-agent crews.',
+    title: 'Meet your agents',
+    summary: 'Chat agents, claws that work on their own, identities and coding agents.',
     group: 'Build with OwnPilot',
     sources: [automation],
     sections: [
@@ -196,22 +196,22 @@ const definitions: Doc[] = [
       {
         title: 'Claw agents: a workspace for the job',
         text: [
-          'A claw works on a mission in cycles, with files, tools, a browser and coding agents. It runs once, continuously, from time to time, or after an event.',
-          'It keeps its instructions, tasks, memory and log in the folder .claw/ of its workspace. You see its files, history and output, and can talk to it.',
+          'A claw works on a mission in cycles, with files, tools, a browser and coding agents. It runs once, continuously, from time to time, after an event, or at the times that you set under Schedules.',
+          'It keeps its instructions, tasks, memory and log in the folder .claw/ of its workspace. You see its files, history and output, and can talk to it. For a part of its work it can start other claws.',
         ],
       },
       {
-        title: 'Soul agents: identity that persists',
+        title: 'Identities: a role that keeps coming back',
         text: [
-          'A soul has a role, a mission, a personality and a checklist. It wakes up on a schedule, does the checklist, and can write to you and to other souls. It learns from your feedback.',
-          'A crew is a group of souls that hands work to each other. Templates give you a start.',
+          'An identity gives a claw a name, a role, a personality and a mission, and says what it may do. You make one under Agents → Profiles, and you can chat with it too.',
+          'With a schedule, OwnPilot also makes the claw that does the mission at these times. Under Agents → Runners you pause it, change its times and read what it did.',
         ],
       },
       {
         title: 'Put boundaries around autonomy',
         text: [
           'A claw has limits for turns, tool calls, time and money. There is no limit for money until you set one. It may not delete, push to git, run destructive commands or change itself, unless you allow it for this claw.',
-          'A soul has a budget per run, day and month, lists of what it may do, and quiet hours. When a claw needs something from you, it asks and waits.',
+          'A claw can also have a budget for a day and a month. With an identity it keeps to the allowed and blocked actions of that identity, and so do the claws that it starts. When it needs something from you, it asks and waits.',
         ],
       },
       {
@@ -270,6 +270,7 @@ const definitions: Doc[] = [
         text: [
           'OpenAI, Anthropic and Google have clients of their own. The list of providers and models, with prices and limits, comes from models.dev, and you can update it in the web interface.',
           'Enter the key in Settings → API Keys and choose the model in Settings → AI Models.',
+          'You can also sign in with ChatGPT and use the models of your plan, under API Keys → OAuth Sign-in. This needs a current Codex CLI on the computer of the gateway, which the Docker image does not have. Speech, images and embeddings still need an API key.',
         ],
       },
       {
@@ -387,7 +388,7 @@ const definitions: Doc[] = [
       {
         title: 'Keep the useful context',
         text: [
-          'OwnPilot keeps tasks, notes, calendar, contacts, bookmarks, expenses, habits and goals. You use them on their pages, and the assistant reads and changes them. After v0.10.0, the calendar can also show a Google calendar, or any other calendar with an iCal address: enter its secret address on the Calendar page, and OwnPilot reads it again every 15 minutes. It only reads those events; change them where they come from.',
+          'OwnPilot keeps tasks, notes, calendar, contacts, bookmarks, expenses, habits and goals. You use them on their pages, and the assistant reads and changes them. The calendar can also show your Google calendar, or any other calendar with an iCal address: choose Connect Google on the Calendar page, enter the secret address, and OwnPilot reads it again every 15 minutes. It only reads those events; change them where they come from.',
         ],
       },
       {
@@ -551,7 +552,7 @@ const definitions: Doc[] = [
         ],
         code: 'git pull\ndocker compose --profile postgres up -d --build',
         codeTitle: 'Update with Docker',
-        note: 'The commands on this website use the main branch, which can be newer than the latest release v0.10.0. For a release, check out its tag.',
+        note: `The commands on this website use the main branch, which can be newer than the latest release v${VERSION}. For a release, check out its tag.`,
       },
       {
         title: 'Keep this website separate',

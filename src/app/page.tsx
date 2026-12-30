@@ -26,9 +26,9 @@ const features = [
   {
     n: '01',
     icon: Bot,
-    title: 'A crew that gets you.',
+    title: 'An agent for the job.',
     description:
-      'Give agents a purpose, a personality, and a place to work. Run a focused task or build a crew that collaborates.',
+      'Give an agent a mission, a personality, and a place to work. It runs once or on a schedule, within the limits you set.',
     href: '/docs/agents/',
     label: 'Meet your agents',
     className: 'feature-agents',
@@ -195,7 +195,7 @@ export default function Home() {
                   <span>⌘</span>
                   <span>◈</span>
                   <i />
-                  <small>A LITTLE TEAM. A LOT OF POSSIBILITY.</small>
+                  <small>ONE MISSION. YOUR LIMITS.</small>
                 </div>
               )}
               {f.n === '02' && (

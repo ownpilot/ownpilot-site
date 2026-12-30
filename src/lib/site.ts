@@ -1,7 +1,7 @@
 export const REPO = 'https://github.com/ownpilot/OwnPilot';
 export const SITE_REPO = 'https://github.com/ownpilot/ownpilot-site';
-export const VERSION = '0.10.0';
-export const SOURCE_COMMIT = '8a536085e811946436434967d95f3fec244b90d5';
+export const VERSION = '0.10.1';
+export const SOURCE_COMMIT = '09f3f7c037ec13370815cf0dfea2d01e96eea35f';
 export const SOURCE = `${REPO}/blob/${SOURCE_COMMIT}`;
 export const dockerCommand = `git clone https://github.com/ownpilot/OwnPilot.git ownpilot
 cd ownpilot
@@ -45,7 +45,7 @@ export const faqs = [
   ],
   [
     'Can agents act without my approval?',
-    'In a chat, the assistant asks before an action with consequences, such as sending an email, deleting a file or changing a setting. The web chat and Telegram show what would run; where nobody can be asked, it is refused. Tools that you put into a trigger or a workflow run as you set them up. Claws and souls work alone, within the limits and budgets that you set for each.',
+    'In a chat, the assistant asks before an action with consequences, such as sending an email, deleting a file or changing a setting. The web chat and Telegram show what would run; where nobody can be asked, it is refused. Tools that you put into a trigger or a workflow run as you set them up. Claws work alone, within the limits and budgets that you set for each.',
   ],
   [
     'Is OwnPilot free to use?',

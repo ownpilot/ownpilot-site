@@ -4,6 +4,8 @@ Reviewed 2026-10-18 for the standalone OwnPilot site.
 
 **Update 2026-12-28:** all product texts were checked again against the main branch after v0.10.0 (`SOURCE_COMMIT` in `src/lib/site.ts`). The notes on the product below describe v0.8.3.
 
+**Update 2026-12-30:** the texts describe v0.10.1, and `SOURCE_COMMIT` is the commit of that tag. Crews and the schedules of souls are gone from the product: a claw does the work, and an identity says who it is and what it may do.
+
 ## Product sources
 
 - Product: https://github.com/ownpilot/OwnPilot

@@ -29,14 +29,15 @@ export default function Changelog() {
             <span className="status-dot" />
             LATEST STABLE
           </span>
-          <time dateTime="2026-12-27">December 27, 2026</time>
+          <time dateTime="2026-12-30">December 30, 2026</time>
         </div>
         <div>
           <h2>OwnPilot v{VERSION}</h2>
           <p>
-            The database moves to PostgreSQL 18, once and with your old data kept. The assistant
-            writes and runs workflows, which take the place of plans. API keys and logins are
-            encrypted in the database, and an extension reaches your data only with a permission.
+            The assistant asks before an action with consequences and goes on when you say yes. Your
+            Google Calendar is in OwnPilot, reminders arrive, and claws run at set times with a
+            budget. You can sign in with ChatGPT. Teams, Pomodoro, the Live Canvas and edge devices
+            are gone.
           </p>
           <p>
             Read “Before you update” in the release notes first. The changelog also lists what is on

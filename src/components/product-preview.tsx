@@ -26,7 +26,7 @@ const panels = [
   {
     name: 'Autonomous hub',
     icon: LayoutDashboard,
-    title: 'A small crew. A clear mission.',
+    title: 'A few agents. A clear mission.',
     subtitle: 'Give every agent a purpose, a workspace, and boundaries.',
     agents: [
       ['Morning briefer', 'A calmer start to your day.', 'Scheduled', 'blue'],
