@@ -217,7 +217,8 @@ const definitions: Doc[] = [
       {
         title: 'Coding agents',
         text: [
-          'OwnPilot starts Claude Code, Codex or Gemini CLI on your computer, shows the terminal and keeps the result. Install the one you want; it uses its own login or an API key from the Config Center. It may work in the workspace only, unless you allow more.',
+          'OwnPilot starts Claude Code, Codex, Gemini CLI, Antigravity or WrongStack on the computer of the gateway, shows the output and keeps the result. Install the one you want and sign in to it there first; Claude Code, Codex and Gemini CLI also take an API key from the Config Center. It starts in the workspace only, unless you allow more folders.',
+          'You can add your own agent that speaks the Agent Client Protocol (ACP), under Settings → Coding Agents. “Test ACP” shows whether it answers. In a session that you start with such an agent, the page shows its requests for permission, and you can send further messages.',
         ],
       },
     ],
@@ -270,7 +271,7 @@ const definitions: Doc[] = [
         text: [
           'OpenAI, Anthropic and Google have clients of their own. The list of providers and models, with prices and limits, comes from models.dev, and you can update it in the web interface.',
           'Enter the key in Settings → API Keys and choose the model in Settings → AI Models.',
-          'You can also sign in with ChatGPT and use the models of your plan, under API Keys → OAuth Sign-in. This needs a current Codex CLI on the computer of the gateway, which the Docker image does not have. Speech, images and embeddings still need an API key.',
+          'You can also sign in with ChatGPT under API Keys → OAuth Sign-in. OwnPilot then lists the models of your account. This needs a current Codex CLI on the computer of the gateway, which the Docker image does not have. Speech, images and embeddings still need an API key.',
         ],
       },
       {
@@ -631,4 +632,6 @@ export const integrations = [
   { name: 'Claude Code', detail: 'Installed coding CLI', category: 'Tools & apps', mark: '✳' },
   { name: 'Codex', detail: 'Installed coding CLI', category: 'Tools & apps', mark: '>_' },
   { name: 'Gemini CLI', detail: 'Installed coding CLI', category: 'Tools & apps', mark: '✧' },
+  { name: 'Antigravity', detail: 'Coding agent over ACP', category: 'Tools & apps', mark: 'A' },
+  { name: 'WrongStack', detail: 'Coding agent over ACP', category: 'Tools & apps', mark: 'W' },
 ];

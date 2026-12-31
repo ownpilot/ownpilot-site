@@ -29,19 +29,19 @@ export default function Changelog() {
             <span className="status-dot" />
             LATEST STABLE
           </span>
-          <time dateTime="2026-12-30">December 30, 2026</time>
+          <time dateTime="2026-12-31">December 31, 2026</time>
         </div>
         <div>
           <h2>OwnPilot v{VERSION}</h2>
           <p>
-            The assistant asks before an action with consequences and goes on when you say yes. Your
-            Google Calendar is in OwnPilot, reminders arrive, and claws run at set times with a
-            budget. You can sign in with ChatGPT. Teams, Pomodoro, the Live Canvas and edge devices
-            are gone.
+            More coding agents work with OwnPilot, and you can add your own over the Agent Client
+            Protocol. Channels remember what a tool returned, claws and channels work with a local
+            model alone, and the pages fit on a phone. The demo answers and the move from SQLite are
+            gone.
           </p>
           <p>
-            Read “Before you update” in the release notes first. The changelog also lists what is on
-            the main branch and not released yet.
+            If you come from v0.10.0 or older, read “Before you update” in the notes of v0.10.1
+            first. The changelog also lists what is on the main branch and not released yet.
           </p>
           <div className="release-links">
             <a
