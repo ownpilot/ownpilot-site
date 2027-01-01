@@ -8,6 +8,8 @@ Reviewed 2026-10-18 for the standalone OwnPilot site.
 
 **Update 2027-01-01:** the texts describe v0.10.2, and `SOURCE_COMMIT` is the commit of that tag. New are Antigravity, WrongStack and agents of your own over ACP.
 
+**Update for v0.11.0 (2027-01-01):** the texts describe v0.11.0, and `SOURCE_COMMIT` is the commit of that tag. New are the Captures page and the change of model and reasoning level in an ACP session.
+
 ## Product sources
 
 - Product: https://github.com/ownpilot/OwnPilot

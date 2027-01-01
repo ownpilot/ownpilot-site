@@ -29,15 +29,15 @@ export default function Changelog() {
             <span className="status-dot" />
             LATEST STABLE
           </span>
-          <time dateTime="2026-12-31">December 31, 2026</time>
+          <time dateTime="2027-01-01">January 1, 2027</time>
         </div>
         <div>
           <h2>OwnPilot v{VERSION}</h2>
           <p>
-            More coding agents work with OwnPilot, and you can add your own over the Agent Client
-            Protocol. Channels remember what a tool returned, claws and channels work with a local
-            model alone, and the pages fit on a phone. The demo answers and the move from SQLite are
-            gone.
+            Quick thoughts have a page of their own, where you or the assistant turn them into
+            tasks, notes and bookmarks. A coding agent session can change its model between two
+            messages, and its access to your tools ends with the session. A channel says which
+            settings are missing when it cannot connect.
           </p>
           <p>
             If you come from v0.10.0 or older, read “Before you update” in the notes of v0.10.1

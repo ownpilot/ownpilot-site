@@ -1,7 +1,7 @@
 export const REPO = 'https://github.com/ownpilot/OwnPilot';
 export const SITE_REPO = 'https://github.com/ownpilot/ownpilot-site';
-export const VERSION = '0.10.2';
-export const SOURCE_COMMIT = '115c975c147d0b5aa44235811f29fee114994307';
+export const VERSION = '0.11.0';
+export const SOURCE_COMMIT = 'e449c1ee88e4840ebffa37c1adf53beb73c72d8a';
 export const SOURCE = `${REPO}/blob/${SOURCE_COMMIT}`;
 export const dockerCommand = `git clone https://github.com/ownpilot/OwnPilot.git ownpilot
 cd ownpilot

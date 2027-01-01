@@ -218,7 +218,7 @@ const definitions: Doc[] = [
         title: 'Coding agents',
         text: [
           'OwnPilot starts Claude Code, Codex, Gemini CLI, Antigravity or WrongStack on the computer of the gateway, shows the output and keeps the result. Install the one you want and sign in to it there first; Claude Code, Codex and Gemini CLI also take an API key from the Config Center. It starts in the workspace only, unless you allow more folders.',
-          'You can add your own agent that speaks the Agent Client Protocol (ACP), under Settings → Coding Agents. “Test ACP” shows whether it answers. In a session that you start with such an agent, the page shows its requests for permission, and you can send further messages.',
+          'You can add your own agent that speaks the Agent Client Protocol (ACP), under Settings → Coding Agents. “Test ACP” shows whether it answers. In a session that you start with such an agent, the page shows its requests for permission, and you can send further messages. Between two messages you can change the model and the reasoning level, when the agent offers that.',
         ],
       },
     ],
@@ -390,6 +390,7 @@ const definitions: Doc[] = [
         title: 'Keep the useful context',
         text: [
           'OwnPilot keeps tasks, notes, calendar, contacts, bookmarks, expenses, habits and goals. You use them on their pages, and the assistant reads and changes them. The calendar can also show your Google calendar, or any other calendar with an iCal address: choose Connect Google on the Calendar page, enter the secret address, and OwnPilot reads it again every 15 minutes. It only reads those events; change them where they come from.',
+          'For a thought that has no place yet, choose Capture on the Dashboard. The Captures page keeps it until you make a task, a note or, when it has a link, a bookmark of it. The assistant can sort your captures too.',
         ],
       },
       {
